@@ -13,7 +13,7 @@ export default function NavBar({ element = [], basepath = "" }) {//element=eleme
     }
     return (
         <div >
-            <div className="navbar bg-base-200 shadow-sm">
+            <div className="navbar">
                 <div className="navbar-start">
                     <Link to="/">
                         <Logo />

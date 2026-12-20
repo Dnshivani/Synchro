@@ -22,7 +22,6 @@ const Home = () => {
     return (
         <div>
             <HomeSection />
-
             <div className='grid grid-flow-col-dense gap-3 p-3'>
                 {iterateTasks()}
             </div>

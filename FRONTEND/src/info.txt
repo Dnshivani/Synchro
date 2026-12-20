@@ -1,0 +1,23 @@
+tasks order:
+1temporary style 
+2.complete frontent components
+3.frame motion
+4.drag and drop kit
+5.svg
+
+..to update the daisyui
+npm i -D daisyui@latest
+
+..check version 
+npm list react tailwindcss daisyui
+
+..deduped:
+nen inka repeated installation chesa anukuna 
+its a concept of react which reuses packages of existing packages 
+example:   react dom needs react instead again creating a separate copy of react it simply reuses the inital react anduke deduped ani rasthadi 
+which means e package original package tho replace chesa nen malli install cheyatle ani.
+
+
+..Dependency deduplication is the process
+ of reducing duplicate installations of packages by reusing a compatible installed version across multiple dependencies.
+  It helps optimize the dependency tree and reduce unnecessary duplication.

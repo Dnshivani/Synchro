@@ -22,5 +22,5 @@ app.get("/", (req, res) => {
     })
 })
 app.listen(port, () => {
-    console.log(chalk.green("server is connected ✅") + chalk.yellow(port));
+    console.log(chalk.green("server is connected 🤣😁") + chalk.yellow(port));
 })

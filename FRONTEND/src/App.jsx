@@ -11,6 +11,7 @@ import Notifications from './Components/DashBoard/Notifications.jsx'
 import Profile from './Components/DashBoard/Profile.jsx'
 import Home from './Components/DashBoard/Home.jsx'
 import DiscoverWorkspace from "./Components/DashBoard/DiscoverWorkspace.jsx"
+import MyWorkSpace from './Components/DashBoard/MyWorkSpace.jsx'
 function App() {
 
   return (
@@ -20,7 +21,7 @@ function App() {
         <Route path="/" element={<Landing />} />
         <Route path="/dashboard" element={<DashBoard />} >
           <Route path="home" element={<Home />} />
-          {/* <Route path="myworkspace" element={<MyWorkSpace />} /> */}
+          <Route path="myworkspace" element={<MyWorkSpace />} />
 
           <Route path="discoverworkspace" element={<DiscoverWorkspace />} />
 
